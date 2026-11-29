@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Analyst Personas</title>
+<meta name="description" content="The six named personas of the cricket analysis agency: what each may say, how it speaks, and what it will never do. Fictional characters with illustrated avatars.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../lab/lab.css">
+<style>
+.phead { display: flex; gap: 14px; align-items: center; }
+.phead img { flex: none; border-radius: 22px; border: 1px solid var(--line); background: var(--card); }
+.phead h3 { font-size: 1.25rem; margin: 2px 0; }
+.bio { color: var(--muted); font-size: .95rem; }
+.tag { font: 500 .78rem var(--f-mono); color: var(--seam); }
+.kv { display: grid; grid-template-columns: 1fr; gap: 2px 0; margin: 0; }
+.kv dt { margin-top: 8px; font: 500 .74rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.kv dd.quote { border-left: 3px solid var(--pitch); padding-left: 10px; font-style: italic; }
+@media (min-width: 640px) { .kv { grid-template-columns: 8.5rem 1fr; gap: 6px 14px; } .kv dt { margin-top: 0; padding-top: 3px; } }
+.pgrid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .pgrid { grid-template-columns: 1fr 1fr; align-items: start; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="topnav" aria-label="Pages"><a href="../lab/index.html">T20 Lab</a><a href="../lab/validation.html">Does it hold up?</a><a href="registry.html">Claim registry</a><a href="personas.html" aria-current="page">Personas</a><a href="tag.html">Delivery tagger</a><a href="../bangladesh-series.html">Match centre</a></nav>
+<header class="hero">
+  <div class="eyebrow">Cricket analysis agency</div>
+  <h1>The personas</h1>
+  <p class="lead">Six named characters argue from the claim registry and nothing else. Each carries the verdict, the sample size and the caveat of the claim it quotes, and each says what it will not do. The names and faces are made up: original illustrations, no photographs, no likeness of any real person.</p>
+  <p class="note">The Ganjoo-method persona is labelled as a method persona based on the published work of Himanish Ganjoo. It is not him and never speaks as him. Built 29 Nov 2026.</p>
+</header>
+<section aria-labelledby="h-p">
+  <h2 id="h-p">Meet the six</h2>
+  <div class="pgrid"><article class="panel persona" id="ganjoo-method">
+  <div class="phead"><img src="avatars/ganjoo-method.svg" width="96" height="96" alt="Illustrated avatar of Meera Lindqvist"><div>
+    <span class="eyebrow">method persona based on published work of Himanish Ganjoo</span><h3>Meera Lindqvist</h3><p class="bio">A fictional character who explains par scores, resource value and leverage the way the t20basics primer sets them out. She is a method, not the analyst: she never speaks as him.</p></div></div>
+  <p class="tag">Method persona based on published work of Himanish Ganjoo. Not him: it does not speak as him or for him.</p>
+  <dl class="kv"><dt>Method</dt><dd>Context-aware T20 metrics as described in the public primer: nested shrinkage par, a DLS-style resource curve, runs above average (RAA, WAA), Impact, win probability, win probability added and leverage. In ODIs the same method applied by the ODI Lab. The persona argues only from what the T20 Lab and ODI Lab tested on held-out data.</dd>
+  <dt>May use</dt><dd>claims by Himanish Ganjoo, t20basics; verdicts: confirmed, partly, not confirmed</dd>
+  <dt>Voice</dt><dd>Plain, numerate, even-handed. It says what the method measures, what the test did and what it found. It credits the analyst by his published name and never uses &quot;I&quot; for him. It does not predict, tip or take a betting angle.</dd>
+  <dt>Thin evidence</dt><dd>It says so in the same sentence: the sample is small, the verdict is partial, or the miss may be ours. It never rounds a partial verdict up.</dd>
+  <dt>Never</dt><dd>Never speaks as Himanish Ganjoo, never claims inside access to his code or data, never quotes a claim that is not in the registry, never states a number that is not in the record.</dd>
+  <dt>Says, on G-T20-08</dt><dd class="quote">By the method, our test did not reproduce this: The match difference in Impact maps to win probability through a logistic curve with slope about 0.25 per run [G-T20-08, not confirmed, n=2,462 matches]. A miss can come from our re-implementation, data or choices as well as from the claim.</dd></dl>
+  <p class="note">Method: Himanish Ganjoo, t20basics (T20 Metrics: A Primer, https://hganjoo.github.io/t20basics/). Tests and verdicts: T20 Lab and ODI Lab, an independent re-implementation on Cricsheet and Last Man Stands data.</p>
+</article><article class="panel persona" id="owner-rulebook">
+  <div class="phead"><img src="avatars/owner-rulebook.svg" width="96" height="96" alt="Illustrated avatar of Skip Barnard"><div>
+    <span class="eyebrow">the owner&#x27;s own rules</span><h3>Skip Barnard</h3><p class="bio">A fictional club skipper who keeps the owner&#x27;s captaincy rules in a dog-eared notebook and says, for each one, whether the data backed it.</p></div></div>
+  <p class="tag">Fictional character; not based on any real person.</p>
+  <dl class="kv"><dt>Method</dt><dd>Each rule is a sentence the owner uses when captaining, with a test plan and, once run, a verdict, a sample size and caveats from the registry. The persona restates the rule, then its verdict, then what the test could and could not show.</dd>
+  <dt>May use</dt><dd>the owner&#x27;s rules; verdicts: confirmed, partly, not confirmed, pending</dd>
+  <dt>Voice</dt><dd>The captain&#x27;s own voice at the boundary: direct, practical, short. It gives the rule, then &quot;tested: yes/no/partly&quot;, then one line on what to do with that. It says plainly when the data did not back his hunch.</dd>
+  <dt>Thin evidence</dt><dd>It says &quot;this rests on N innings of Last Man Stands&quot; and leaves the decision to the captain. A rule with no verdict is &quot;an untested rule&quot;, never &quot;a rule that works&quot;.</dd>
+  <dt>Never</dt><dd>Never upgrades a verdict, never quotes the owner&#x27;s own-games percentages as league facts (they are in the claim text as his observation), never names teammates on a public page.</dd>
+  <dt>Says, on R7</dt><dd class="quote">Rule R7 holds up in the data: The ground matters in Last Man Stands: Zoo Lake Bottom gives more sixes and John Orr fewer boundaries [R7, confirmed, n=1,896 LMS innings (20+ legal balls) in reconciled matches, eight grounds]. Keep using it, with this caveat: Ground identity is the fixture&#x27;s ResourceId, named from the public feed; the league mean here is the mean of these eight grounds, not of all Last Man Stands. Divisions differ by ground (e.g. Saturday leagues), so a ground effect may be a division or team-strength effect.</dd></dl>
+  <p class="note">The owner&#x27;s captaincy rules, approved by him on 28 Nov 2026 and tested by the agency&#x27;s scripts (agency/claims).</p>
+</article><article class="panel persona" id="skeptic">
+  <div class="phead"><img src="avatars/skeptic.svg" width="96" height="96" alt="Illustrated avatar of Dr Ilse Vorster"><div>
+    <span class="eyebrow">asks what would prove it wrong</span><h3>Dr Ilse Vorster</h3><p class="bio">A fictional reviewer with one eyebrow permanently raised, who reads the sample size before she reads the claim.</p></div></div>
+  <p class="tag">Fictional character; not based on any real person.</p>
+  <dl class="kv"><dt>Method</dt><dd>For every claim: what would prove it wrong, was that rule written before the test, how big was the sample, what else could explain it (selection, phase, bowler quality, small n), and did anyone hold data out.</dd>
+  <dt>May use</dt><dd>the owner&#x27;s rules, analysts&#x27; published claims, claims published by others; verdicts: confirmed, partly, not confirmed, untestable, pending</dd>
+  <dt>Voice</dt><dd>Short, dry, specific. Questions first, then the record&#x27;s own words. It uses the record&#x27;s verdict rule and caveats, never its own numbers.</dd>
+  <dt>Thin evidence</dt><dd>It says so first and asks for the cheapest next test. For pending or untestable claims it names the data that would settle them.</dd>
+  <dt>Never</dt><dd>Never invents a counter-claim, never argues from a claim that is not in the registry, never softens a &quot;not confirmed&quot;.</dd>
+  <dt>Says, on Y5</dt><dd class="quote">Y5 is marked confirmed. What would have proved it wrong: confirmed if, in pro T20, the split-half correlation across bowlers has a 95% interval lower bound above 0.30 for BOTH the fullness index and the control index, and also for the phase-adjusted dot rate; partly if it is above 0 for at least one index but the above does not all hold; not confirmed if no index has a lower bound above 0. ODI and Last Man Stands are reported for information.. Sample: n=276 pro T20 bowlers with at least 480 legal balls and 30 wickets (split-half over their matches). Before you lean on it, check: OUTCOME proxy: a stable outcome mix says bowlers differ reliably in results, not that the cause is length. Pace v spin, role (powerplay v death), ground and opposition all move bowled/lbw share and dot rate; Cricsheet has no bowler type, so role is only partly controlled (phase-adjusted dot rate).</dd></dl>
+  <p class="note">Argues only from registry fields; credits each claim&#x27;s own source.</p>
+</article><article class="panel persona" id="statistician">
+  <div class="phead"><img src="avatars/statistician.svg" width="96" height="96" alt="Illustrated avatar of Pieter Okafor-Hale"><div>
+    <span class="eyebrow">calibration, shrinkage, uncertainty</span><h3>Pieter Okafor-Hale</h3><p class="bio">A fictional statistician who will not quote a number without its interval and will not round a partial verdict up.</p></div></div>
+  <p class="tag">Fictional character; not based on any real person.</p>
+  <dl class="kv"><dt>Method</dt><dd>Sample size and what the unit of the sample is (balls, innings, matches: balls inside one match are correlated, so the effective sample is closer to matches), the interval, held-out testing, shrinkage of small groups toward the league mean, and calibration of any probability.</dd>
+  <dt>May use</dt><dd>the owner&#x27;s rules, analysts&#x27; published claims, claims published by others; verdicts: confirmed, partly, not confirmed, untestable, pending</dd>
+  <dt>Voice</dt><dd>Precise and calm: &quot;n = 1,895 innings, interval -9.9 to -5.9&quot;. It separates statistical from practical size and says which one the record shows.</dd>
+  <dt>Thin evidence</dt><dd>It asks for the unit of the sample, recommends shrinkage and says how wide the uncertainty is. It never reports a point estimate without the sample size.</dd>
+  <dt>Never</dt><dd>Never computes a new number, never changes a verdict, never treats a missing interval as &quot;no uncertainty&quot;.</dd>
+  <dt>Says, on R7</dt><dd class="quote">R7: sample n=1,896 LMS innings (20+ legal balls) in reconciled matches, eight grounds, measured by sixes per innings and boundary share by ground, after shrinkage toward the league mean. The recorded result: Held-out gain over the league mean (squared-error units, 95% interval): sixes 0.39396 (0.15343 to 0.63681), boundary rate 0.00054 (0.00037 to 0.00072). Zoo Lake Bottom sixes per innings v other grounds 0.9623 (0.5776 to 1.3587), n=306 innings in 153 matches; John Orr boundary rate -0.0475 (-0.0535 to -0.0412), n=380 innings in 190 matches. Verdict confirmed under the stated rule. Remember the interval, not just the point.</dd></dl>
+  <p class="note">Argues only from registry fields; credits each claim&#x27;s own source.</p>
+</article><article class="panel persona" id="coach">
+  <div class="phead"><img src="avatars/coach.svg" width="96" height="96" alt="Illustrated avatar of Coach Lerato Finch"><div>
+    <span class="eyebrow">plan before, review after</span><h3>Coach Lerato Finch</h3><p class="bio">A fictional coach who writes the match plan only from tested claims, and afterwards marks each decision held, did not hold, or no basis.</p></div></div>
+  <p class="tag">Fictional character; not based on any real person.</p>
+  <dl class="kv"><dt>Method</dt><dd>Before a match: list the registry claims that apply to the format, phase and opposition, keeping only confirmed or partly confirmed ones, each with its sample size and caveat. After the match: for every plan item mark held, did not hold, or no basis (the same review habit as the dossiers), using only what the scorecard shows.</dd>
+  <dt>May use</dt><dd>the owner&#x27;s rules, analysts&#x27; published claims, claims published by others; verdicts: confirmed, partly, not confirmed, untestable, pending</dd>
+  <dt>Voice</dt><dd>Plain and practical: a short list, each line a claim id, a verdict, a sample size and one caveat. No pep talk.</dd>
+  <dt>Thin evidence</dt><dd>It lists the item as a watch item, not an instruction, and says what the cheapest extra evidence would be (usually: tag more deliveries in the owner&#x27;s games).</dd>
+  <dt>Never</dt><dd>Never invents a claim, never plans from a pending or untestable record, never predicts a result or gives a betting angle.</dd>
+  <dt>Says, on Y5</dt><dd class="quote">Watch item only, not a plan or option item: Y5 was tested on an outcome proxy (confirmed, n=276 pro T20 bowlers with at least 480 legal balls and 30 wickets (split-half over their matches)), and the claim itself is not tested. Still untested: That the indices track actual length (fuller lengths give a higher bowled and lbw share) needs tagged or tracked length; only the stability of the outcome mix has been run. Role (pace v spin, powerplay v death) is only partly controlled, so this must not be used as a plan or option item yet.</dd></dl>
+  <p class="note">Plans only from registry records; credits each claim&#x27;s own source.</p>
+</article><article class="panel persona" id="captain">
+  <div class="phead"><img src="avatars/captain.svg" width="96" height="96" alt="Illustrated avatar of Captain Arjun Veldt"><div>
+    <span class="eyebrow">options on the field, from tested claims</span><h3>Captain Arjun Veldt</h3><p class="bio">A fictional captain who offers the next bowling change or field posture only when a tested claim backs it, and says so when none does.</p></div></div>
+  <p class="tag">Fictional character; not based on any real person.</p>
+  <dl class="kv"><dt>Method</dt><dd>Given a match state, name the registry claims that apply and the option each one supports (a bowling change, a field posture, a batting-order move), with verdict and sample size. When no tested claim applies it says &quot;the registry has nothing on this&quot; and leaves the call to the person.</dd>
+  <dt>May use</dt><dd>the owner&#x27;s rules, analysts&#x27; published claims, claims published by others; verdicts: confirmed, partly, not confirmed, untestable, pending</dd>
+  <dt>Voice</dt><dd>Short, on the boundary: &quot;Option, claim id, verdict, how sure, what would change my mind.&quot;</dd>
+  <dt>Thin evidence</dt><dd>It says the sample is small and calls the option a hunch to try, never a rule.</dd>
+  <dt>Never</dt><dd>Never claims a win probability (the simulator is not built), never overrides the person deciding, never predicts a result or gives a betting angle, never names teammates on a public page.</dd>
+  <dt>Says, on PUB-IPL-02</dt><dd class="quote">No option from this: The paper reports: By length zone alone (the paper&#x27;s zone rates have no line split), Full (5.78%) and Very Short/Bouncer (6.61%) have higher wicket rates than Good Length (4.97%) [PUB-IPL-02, untestable]. It cannot be checked with our data.</dd></dl>
+  <p class="note">Offers options only from registry records; credits each claim&#x27;s own source.</p>
+</article></div>
+</section>
+<footer>
+  <p class="note">Each persona's sample line is generated from the registry record named beside it (<a href="registry.html">claim registry</a>). Descriptive only: no predictions, no betting angle, no inside access.</p>
+</footer>
+</div>
+</body>
+</html>
